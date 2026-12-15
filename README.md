@@ -1,65 +1,65 @@
-<h1 align="center">Hi, I'm Aditi 👋</h1>
+<h1 align="center">Aditi Jain</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=600&lines=Analyst+%40+KPMG+India;Computer+Science+Engineer;Backend+%26+System+Design+Enthusiast;Building+with+Python%2C+Java+%26+LLMs" alt="Typing SVG" />
+  <b>Analyst @ KPMG India</b> · Backend engineering · Java & Spring Boot · Applied AI
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aditi-jain-98509b24b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/aditijain8"><img src="https://img.shields.io/github/followers/aditijain8?label=Followers&style=for-the-badge&logo=github&color=6C63FF" alt="Followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=aditijain8&label=Profile+Views&style=for-the-badge&color=6C63FF" alt="Profile views" />
+  <a href="https://aditi-portfolio-5dh.pages.dev"><img src="https://img.shields.io/badge/Portfolio-aditi--portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aditijain8/"><img src="https://img.shields.io/badge/LinkedIn-aditijain8-0F172A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/aditijain8?tab=repositories"><img src="https://img.shields.io/badge/GitHub-aditijain8-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 ---
 
-### 👩‍💻 About Me
+### About
 
-- 💼 Analyst at **KPMG India**, where I work on backend platforms and AI-powered tooling
-- 🎓 B.Tech in Computer Science & Engineering, **SRM Institute of Science and Technology**
-- 🧠 I enjoy designing clean, scalable backends and turning messy problems into working systems
-- 🌱 Currently learning **System Design**, **Scalable Web Applications** and **LLM / RAG applications**
+I'm a Computer Science graduate (B.Tech, SRM Institute of Science and Technology) working as an **Analyst at KPMG India**, where I build backend services with **Spring Boot and PostgreSQL** and integrate AI features into internal products.
 
-### 🛠️ Tech Stack
+- **Work:** backend for an enterprise workforce-staffing platform and an AI-powered meeting transcription & Q&A assistant
+- **Interests:** clean API design, scalable backends, system design, and LLM / RAG applications
+- **Currently learning:** system design and production-grade LLM applications
 
-**Languages**
+### Featured projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,cpp" alt="Languages" />
-</p>
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Portfolio**](https://github.com/aditijain8/portfolio) · [live](https://aditi-portfolio-5dh.pages.dev) | Full-stack portfolio with an admin dashboard, DB-backed projects and secure resume publishing | React, TypeScript, Spring Boot, PostgreSQL |
+| [**Smart Resource Hiring**](https://github.com/aditijain8/Smart-Resource-Hiring-Project) | Role-based hiring & resource-allocation platform with JWT auth | Spring Boot, Spring Security, React |
+| [**ConnectChat**](https://github.com/aditijain8/CHAT--APP) | Real-time chat app with auth, online presence and live messaging | MongoDB, Express, React, Node, Socket.io |
+| [**SmartGainz AI**](https://github.com/aditijain8/SmartGAINZ_AI) · [live](https://smart-gainz-ai-y6hy.vercel.app/) | Voice-driven AI fitness coach that generates personalised diet plans | Next.js, Vapi, Convex, Clerk |
+| [**Depression AI System**](https://github.com/aditijain8/depression_detection) | Multimodal NLP + behavioural-analytics screening system (non-clinical) | FastAPI, Python, TypeScript |
+| [**Fake News Prediction**](https://github.com/aditijain8/Fake-News-Prediction) | NLP classifier that flags unreliable news articles | Python, NLTK, scikit-learn |
 
-**Backend & Frameworks**
+### Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,spring,react" alt="Frameworks" />
-</p>
+**Languages**  
+![Java](https://img.shields.io/badge/Java-1F2937?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-1F2937?style=flat-square&logo=postgresql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-1F2937?style=flat-square&logo=cplusplus&logoColor=white)
 
-**Databases & Tools**
+**Backend & frameworks**  
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-1F2937?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-1F2937?style=flat-square&logo=springsecurity&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-1F2937?style=flat-square&logo=nextdotjs&logoColor=white)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github" alt="Databases and tools" />
-</p>
-
-**Concepts & AI**
-
-`REST APIs` · `Microservices` · `System Design` · `LLM APIs` · `RAG` · `Prompt Engineering`
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aditijain8&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditijain8&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aditijain8&theme=radical&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aditijain8&theme=react-dark&hide_border=true&area=true" alt="Contribution graph" />
-</p>
+**Data, AI & tools**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-1F2937?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=white)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs_%26_RAG-1F2937?style=flat-square&logo=openai&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-<p align="center"><i>Learning. Building. Improving. Every day.</i> ✨</p>
+<p align="center">
+  <a href="https://aditi-portfolio-5dh.pages.dev">Portfolio</a> · <a href="https://www.linkedin.com/in/aditijain8/">LinkedIn</a>
+</p>
