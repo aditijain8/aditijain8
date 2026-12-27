@@ -26,7 +26,7 @@ I'm a Computer Science graduate (B.Tech, SRM Institute of Science and Technology
 | --- | --- | --- |
 | [**Portfolio**](https://github.com/aditijain8/portfolio) · [live](https://aditi-portfolio-5dh.pages.dev) | Full-stack portfolio with an admin dashboard, DB-backed projects and secure resume publishing | React, TypeScript, Spring Boot, PostgreSQL |
 | [**Smart Resource Hiring**](https://github.com/aditijain8/Smart-Resource-Hiring-Project) | Role-based hiring & resource-allocation platform with JWT auth | Spring Boot, Spring Security, React |
-| [**ConnectChat**](https://github.com/aditijain8/CHAT--APP) | Real-time chat app with auth, online presence and live messaging | MongoDB, Express, React, Node, Socket.io |
+| [**ConnectChat**](https://github.com/aditijain8/CHAT--APP) · [live](https://chat-app-1ben.onrender.com/login) | Real-time chat app with auth, online presence and live messaging | MongoDB, Express, React, Node, Socket.io |
 | [**SmartGainz AI**](https://github.com/aditijain8/SmartGAINZ_AI) · [live](https://smart-gainz-ai-y6hy.vercel.app/) | Voice-driven AI fitness coach that generates personalised diet plans | Next.js, Vapi, Convex, Clerk |
 | [**Depression AI System**](https://github.com/aditijain8/depression_detection) | Multimodal NLP + behavioural-analytics screening system (non-clinical) | FastAPI, Python, TypeScript |
 | [**Fake News Prediction**](https://github.com/aditijain8/Fake-News-Prediction) | NLP classifier that flags unreliable news articles | Python, NLTK, scikit-learn |
